@@ -46,11 +46,12 @@ I enjoy solving practical problems through software engineering, whether it's de
 
 <br><br>
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask"/>
+<img src="https://skillicons.dev/icons?i=react,fastapi"/>
 
 <br><br>
 
 <img src="https://skillicons.dev/icons?i=tensorflow,mongodb,mysql,docker,linux,git,vscode"/>
+<img src="https://skills.syvixor.com/api/icons?i=n8n"/>
 
 </p>
 
