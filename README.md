@@ -40,7 +40,7 @@ I enjoy solving practical problems through software engineering, whether it's de
 
 ## Technology Stack
 
-<p align="center">
+<p align="left">
 
 <img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript"/>
 
