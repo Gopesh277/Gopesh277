@@ -2,15 +2,13 @@
 
 # Gopesh
 
-### AI | Machine Learning | Full Stack Engineering | Cloud 
+### AI | Machine Learning | Full Stack Engineering | Cloud
 
 *Transforming ideas into applications.*
 
-<p>
-  <a href="https://github.com/Gopesh277">
-    <img src="https://img.shields.io/badge/GitHub-Gopesh277-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+<a href="https://github.com/Gopesh277">
+  <img src="https://img.shields.io/badge/GitHub-Gopesh277-181717?style=for-the-badge&logo=github" />
+</a>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=4000&pause=1000&center=true&vCenter=true&width=700&lines=Artificial+Intelligence;Machine+Learning;Full+Stack+Development;Linux+%7C+Docker+%7C+Cloud;Always+Learning.+Always+Building."/>
 
@@ -22,7 +20,9 @@
 
 I'm a Computer Science Engineering student passionate about designing software that combines **Artificial Intelligence**, **Machine Learning**, and **modern backend systems**.
 
-I enjoy solving practical problems through software engineering, whether it's developing AI-powered applications, scalable web platforms, or automation tools. My goal is to build products that are reliable, efficient, and meaningful.
+I enjoy solving practical problems through software engineering, whether it's developing AI-powered applications, scalable web platforms, or automation tools.
+
+My goal is to build products that are reliable, efficient, and meaningful.
 
 ---
 
@@ -41,57 +41,65 @@ I enjoy solving practical problems through software engineering, whether it's de
 ## Technology Stack
 
 <p align="left">
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript"/>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=react,fastapi"/>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=tensorflow,mongodb,mysql,docker,linux,git,vscode"/>
-<img src="https://skills.syvixor.com/api/icons?i=n8n"/>
-
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=react,fastapi,tensorflow,mongodb,mysql" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,vscode" />
+  <img src="https://skills.syvixor.com/api/icons?i=n8n" />
 </p>
 
 ---
 
 ## Featured Work
 
-### 🏥 AI LEGAL ASSISTANT
-Real-time contract verification, checks vulnerabilities,calculates risk score and recommend deal signing! .
+### AI Legal Assistant
+Real-time contract verification, vulnerability detection, risk scoring, and deal-signing recommendations.
 
-### 📦 AI AUTO DATA CLEANING
-Smart data cleaning for the datasets!
+### AI Auto Data Cleaning
+An intelligent data-cleaning tool designed to automate dataset preprocessing.
 
-### 🔐 RSA Encryption Platform
-A Flask-based application demonstrating secure RSA encryption and decryption with an intuitive web interface.
+### RSA Encryption Platform
+A Flask-based application demonstrating secure RSA encryption and decryption through an intuitive web interface.
 
-### 🛡 Python Honeypot
+### Python Honeypot
 A lightweight security system that captures intrusion attempts, records attacker activity, and visualizes threat data.
 
 ---
 
 ## GitHub Analytics
 
-<p align="center">
+<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gopesh277&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Gopesh277&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gopesh277&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gopesh277&layout=compact&theme=github_dark&hide_border=true" />
 
-</p>
+</div>
 
 ---
 
 ## Contribution Activity
 
-<p align="center">
+<div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Gopesh277&theme=github-dark-blue&hide_border=true"/>
+### GitHub Contribution Graph
 
-</p>
+<img src="https://ghchart.rshah.org/409ba5/Gopesh277" alt="Gopesh's GitHub contribution graph" width="100%" />
+
+<br><br>
+
+### Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=Gopesh277&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+
+<br><br>
+
+### Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gopesh277&theme=github-compact&hide_border=true&area=true" width="100%" />
+
+</div>
 
 ---
 
@@ -119,17 +127,17 @@ A lightweight security system that captures intrusion attempts, records attacker
 
 ## Let's Connect
 
-<p align="left">
+<div align="left">
 
 <a href="https://github.com/Gopesh277">
-<img src="https://skillicons.dev/icons?i=github"/>
+  <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
 <!-- Add LinkedIn -->
 <!-- Add Portfolio -->
 <!-- Add Email -->
 
-</p>
+</div>
 
 ---
 
@@ -142,4 +150,3 @@ Thanks for visiting my profile.
 ⭐ If you find my projects interesting, consider giving them a star.
 
 </div>
-````
