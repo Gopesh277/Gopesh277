@@ -71,9 +71,9 @@ A lightweight security system that captures intrusion attempts, records attacker
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Gopesh277&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<img src="assets/stats.svg" alt="Gopesh's GitHub figures: contributions, commits, public projects and pull requests" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gopesh277&layout=compact&theme=github_dark&hide_border=true" />
+<img src="assets/languages.svg" alt="Languages used across Gopesh's public projects" />
 
 </div>
 
